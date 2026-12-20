@@ -1,5 +1,7 @@
 # Simple Banking System
 
+**English** · [Türkçe](README.tr.md)
+
 A console-based banking application built with Python using Object-Oriented Programming (OOP) principles and basic Data Structures.
 
 ## Features
