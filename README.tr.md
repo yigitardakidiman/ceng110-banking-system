@@ -16,7 +16,7 @@ Python ile Nesne Yönelimli Programlama (OOP) ilkeleri ve temel veri yapıları 
 ## Proje Yapısı
 
 ```
-OTU-CENG-Simple-Banking-System/
+ceng110-banking-system/
 │
 ├── src/                                          # Kaynak kod dizini
 │   ├── account.py                                # Account ADT - Tekil hesap yönetimi
@@ -25,7 +25,7 @@ OTU-CENG-Simple-Banking-System/
 │   ├── test_banking.py                           # Otomatik test paketi
 │   └── transaction.py                            # Transaction ve TransactionStack ADT'leri
 │
-├── CENG110 - Simle Banking System Report.pdf     # Proje raporu
+├── CENG110 - Simple Banking System Report.pdf    # Proje raporu
 └── README.md                                     # Bu dosya - Proje dokümantasyonu
 ```
 
@@ -68,7 +68,7 @@ OTU-CENG-Simple-Banking-System/
 Bankacılık sistemini başlatmak için `main.py` dosyasını çalıştırmanız gerekiyor. Terminali ya da komut istemini açıp şu komutları çalıştırın:
 
 ```bash
-cd OTU-CENG-Simple-Banking-System/src
+cd ceng110-banking-system/src
 python main.py
 ```
 
@@ -79,7 +79,7 @@ Uygulama açıldıktan sonra ilgili numaraları yazarak menüler arasında gezin
 Proje, özel test doğrulamalarıyla yazılmış kapsamlı bir test paketi içeriyor. Tüm bileşenlerin doğru çalıştığını kontrol etmek için şunu çalıştırın:
 
 ```bash
-cd OTU-CENG-Simple-Banking-System/src
+cd ceng110-banking-system/src
 python test_banking.py
 ```
 

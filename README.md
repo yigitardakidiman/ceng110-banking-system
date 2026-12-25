@@ -16,7 +16,7 @@ A console-based banking application built with Python using Object-Oriented Prog
 ## Project Structure
 
 ```
-OTU-CENG-Simple-Banking-System/
+ceng110-banking-system/
 │
 ├── src/                                          # Source code directory
 │   ├── account.py                                # Account ADT - Individual account management
@@ -25,7 +25,7 @@ OTU-CENG-Simple-Banking-System/
 │   ├── test_banking.py                           # Automated test suite
 │   └── transaction.py                            # Transaction & TransactionStack ADTs
 │
-├── CENG110 - Simle Banking System Report.pdf     # Project Report
+├── CENG110 - Simple Banking System Report.pdf    # Project Report
 └── README.md                                     # This file - Project documentation
 ```
 
@@ -68,7 +68,7 @@ OTU-CENG-Simple-Banking-System/
 To start the banking system, you need to execute the `main.py` file. Open your terminal or command prompt and run the following commands:
 
 ```bash
-cd OTU-CENG-Simple-Banking-System/src
+cd ceng110-banking-system/src
 python main.py
 ```
 
@@ -79,7 +79,7 @@ Once the application starts, you can navigate through the interactive menus by t
 The project includes a comprehensive test suite with custom test assertions. To verify that all components are working correctly, run:
 
 ```bash
-cd OTU-CENG-Simple-Banking-System/src
+cd ceng110-banking-system/src
 python test_banking.py
 ```
 
